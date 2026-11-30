@@ -1,0 +1,984 @@
+# NTRO register for ANU Research Portal Plus (Pure). Hand-curated.
+# `uv run scripts/pure_export.py ntro sync` adds new records and fills empty
+# fields; it never overwrites values you have set. Set pure.status to
+# todo | submitted | in-pure | skip. pure_type is one of:
+#   live-performance: Live performance of creative work
+#   recorded-work: Recorded/rendered creative work
+#   original-creative-work: Original creative work
+#   curated-event: Curated or produced substantial public exhibition/event
+# research_statement: three parts, 2000 characters in total.
+
+- id: 2026-smcclablive-3-new-music-for-computer
+  title: 'SMCClablive #3 — new music for computer and radio'
+  pure_type: live-performance
+  date: '2026-11-19'
+  venue: 'SMCClablive #3, Band Room, ANU School of Music'
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alexander Hunter
+    role: Performer
+  - name: Albert-Ngabo Niyonsenga
+    role: Performer
+  url: https://smcclab.au/2026/11/17/smcclablive-3.html
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2026-11-19:smcclablive-3-new-music-for-computer
+- id: 2026-smcclablive-2-andromeda-is-coming-hyphae
+  title: 'SMCClablive #2 — Andromeda is Coming (Hyphae album launch)'
+  pure_type: live-performance
+  date: '2026-06-03'
+  venue: 'SMCClablive #2, Big Band Room, ANU School of Music'
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alec Hunter
+    role: Performer
+  - name: SMCClab students
+    role: Performer
+  url: https://smcclab.au/2026/03/31/smcclablive-2.html
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2026-06-03:smcclablive-2-andromeda-is-coming-hyphae
+- id: 2026-回溯-retrace-co-constructing-a-dual
+  title: '回溯 (Retrace): Co-constructing a Dual Feedback Apparatus'
+  pure_type: live-performance
+  date: 2026-06
+  venue: NIME 2026 musical program
+  city: London
+  country: United Kingdom
+  my_role: ''
+  contributors:
+  - name: Yichen Wang
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: https://doi.org/10.5281/zenodo.20782069
+  video: ''
+  doi: 10.5281/zenodo.20782069
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2026:回溯-retrace-co-constructing-a-dual
+  - publications.bib:nime2026_music_15
+- id: 2026-performing-with-intelligent-instruments-at-soundout
+  title: Performing with intelligent instruments at SoundOut
+  pure_type: live-performance
+  date: '2026'
+  venue: SoundOut Festival 2026
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Yichen Wang
+    role: Performer
+  url: https://charlesmartin.au/blog/2026/02/01/soundout-2026
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2026:performing-with-intelligent-instruments-at-soundout
+- id: 2025-magic-lantern-show-heritage-in-the
+  title: Magic Lantern show — Heritage in the Limelight
+  pure_type: live-performance
+  date: '2025-10-04'
+  venue: River of Art Festival, Narooma Kinema
+  city: Narooma
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2025-10-04:magic-lantern-show-heritage-in-the
+- id: 2025-dream-tent-a-sonic-reconstruction-of
+  title: 'Dream Tent: a sonic reconstruction of a 19th-century mind therapy device'
+  pure_type: original-creative-work
+  date: '2025-09-17'
+  venue: ANU Drill Hall Gallery (Light Source exhibition, RGB+ events)
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Martyn Jolly
+    role: Performer
+  url: https://charlesmartin.au/blog/2025/09/17/dream-tent
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2025-09-17:dream-tent-a-sonic-reconstruction-of
+- id: 2024-wrecked-magic-lantern-show
+  title: Wrecked — magic lantern show
+  pure_type: live-performance
+  date: '2024-10-19'
+  venue: Headland Writers Festival
+  city: Tathra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alec Hunter
+    role: Performer
+  - name: Martyn Jolly
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2024-10-19:wrecked-magic-lantern-show
+- id: 2024-andromeda-is-coming-and-artificially-intelligent
+  title: Andromeda is Coming and Artificially Intelligent Friends
+  pure_type: live-performance
+  date: '2024-05-29'
+  venue: Big Band Room, ANU School of Music
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Alec Hunter
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  - name: Yichen Wang
+    role: Performer
+  - name: Sandy Ma
+    role: Performer
+  url: https://smcclab.au/2024/05/16/andromeda-concert.html
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2024-05-29:andromeda-is-coming-and-artificially-intelligent
+- id: 2023-music-re-ality-a-collaborative-improvisation
+  title: 'Music(re)ality: A Collaborative Improvisation between Virtual and Real World'
+  pure_type: live-performance
+  date: '2023'
+  venue: NIME 2023 musical program
+  city: Mexico City
+  country: Mexico
+  my_role: ''
+  contributors:
+  - name: Yichen Wang
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: https://doi.org/10.5281/zenodo.17542524
+  video: ''
+  doi: 10.5281/zenodo.17542524
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2023:music-re-ality-a-collaborative-improvisation
+- id: 2022-magic-lantern-performance-heritage-in-the
+  title: Magic Lantern performance — Heritage in the Limelight
+  pure_type: live-performance
+  date: 2022-03
+  venue: Dynamo Hub, Gorman Arts Centre
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alec Hunter
+    role: Performer
+  - name: Martyn Jolly
+    role: Performer
+  - name: Rachael Thoms
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2022-03:magic-lantern-performance-heritage-in-the
+- id: 2022-cubing-sound-ensemble
+  title: Cubing Sound Ensemble
+  pure_type: original-creative-work
+  date: '2022'
+  venue: OzCHI 2022 creative program
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Yichen Wang
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: https://www.yichenwang.io/works
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2022:cubing-sound-ensemble
+- id: 2021-magic-lantern-performance-heritage-in-the
+  title: Magic Lantern performance — Heritage in the Limelight
+  pure_type: live-performance
+  date: '2021-02-18'
+  venue: PhotoAccess
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alec Hunter
+    role: Performer
+  - name: Martyn Jolly
+    role: Performer
+  - name: Elisa deCourcy
+    role: Performer
+  - name: Rachael Thoms
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2021-02-18:magic-lantern-performance-heritage-in-the
+- id: 2018-stillness-under-tension-performance-for-myo
+  title: 'Stillness Under Tension: Performance for Myo armbands and Bela embedded computers'
+  pure_type: live-performance
+  date: 2018-06
+  venue: Musical Program of the International Conference on New Interfaces for Musical Expression
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Patrick Martin
+    role: Performer
+  - name: Alexander Refsum Jensenius
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2018ae
+- id: 2017-stillness-under-tension-performance-for-myo
+  title: 'Stillness Under Tension: Performance for Myo armbands and Bela embedded computers'
+  pure_type: live-performance
+  date: 2017-11
+  venue: 'MusicLab vol.1: Biophysical Music'
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles P. Martin
+    role: Performer
+  - name: Alexander Refsum Jensenius
+    role: Performer
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Performer
+  - name: Victoria Johnson
+    role: Performer
+  url: https://youtu.be/tDkJqoFpnF8
+  video: https://youtu.be/tDkJqoFpnF8
+  doi: 10.5281/zenodo.1215956
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2017zz
+- id: 2017-ensemble-metatone-3-hour-improvised-touchscreen
+  title: 'Ensemble Metatone: 3-hour improvised touchscreen performance'
+  pure_type: live-performance
+  date: 2017-09
+  venue: Elvelangs i Fakkellys (River walk by lantern light)
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Patrick Martin
+    role: Performer
+  - name: Victor Evaristo Gonzalez Sanchez
+    role: Performer
+  - name: Tejaswinee Kelkar
+    role: Performer
+  - name: Agata Zelechowska
+    role: Performer
+  - name: Stig Johan Berggren
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Benedikte Wallace
+    role: Performer
+  - name: Henrik Brustad
+    role: Performer
+  - name: Bjørnar Utne-Reitan
+    role: Performer
+  - name: Kai Olav Ellefsen
+    role: Performer
+  - name: Tønnes Frostad Nygaard
+    role: Performer
+  - name: Vegard Dønnem Søyseth
+    role: Performer
+  - name: Guilherme Schmidt Câmara
+    role: Performer
+  - name: Ximena Alarcón Diaz
+    role: Performer
+  url: https://youtu.be/NepiJe-TB_Q
+  video: https://youtu.be/NepiJe-TB_Q
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2017an
+- id: 2017-sverm-resonans-performance-installation-for-acoustically
+  title: 'Sverm-Resonans: Performance Installation for Acoustically-Activated Guitars'
+  pure_type: live-performance
+  date: 2017-09
+  venue: Program of the Ultima Contemporary Music Festival, Oslo
+  city: Sentralen
+  country: Norway
+  my_role: ''
+  contributors:
+  - name: Alexander Refsum Jensenius
+    role: Performer
+  - name: Kari Anne Vadstensvik Bjerkestrand
+    role: Performer
+  - name: Victoria Johnson
+    role: Performer
+  - name: Victor Evaristo Gonzalez Sanchez
+    role: Performer
+  - name: Agata Zelechowska
+    role: Performer
+  - name: Charles Patrick Martin
+    role: Performer
+  url: http://www.uio.no/english/research/groups/fourms/projects/sverm/events/2017/ultima/index.html
+  video: https://youtu.be/fhTuI3AhZL0
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Jensenius2017aa
+- id: 2017-andromeda-is-coming
+  title: Andromeda is Coming
+  pure_type: recorded-work
+  date: 2017-07
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Alexander Hunter
+    role: Performer
+  url: https://collectedresonances.bandcamp.com/album/andromeda-is-coming
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2017ap
+- id: 2017-neural-touchscreen-ensemble-2017-07-03
+  title: Neural Touchscreen Ensemble [Performance] 2017-07-03
+  pure_type: live-performance
+  date: 2017-07
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Patrick Martin
+    role: Performer
+  url: https://doi.org/10.5281/zenodo.831910
+  video: https://youtu.be/FpQCAd0zKiU
+  doi: 10.5281/zenodo.831910
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2017ad
+- id: 2016-phaserings-for-ipad-ensemble-and-ensemble
+  title: PhaseRings for iPad Ensemble and Ensemble Director Agent
+  pure_type: live-performance
+  date: 2016-07
+  venue: Musical Program of the International Conference on Auditory Display
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles P. Martin
+    role: Performer
+  url: http://www.icad.org/icad2016/proceedings/concert/ICAD2016_paper_99.pdf
+  video: https://youtu.be/aDEQMLwd8ok
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2016ac
+- id: 2015-andromeda-is-coming
+  title: Andromeda is Coming
+  pure_type: live-performance
+  date: 2015-11
+  venue: Electrofringe Festival
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles P. Martin
+    role: Performer
+  - name: Alexander Hunter
+    role: Performer
+  url: https://youtu.be/BhrBdgrBwD0
+  video: https://youtu.be/BhrBdgrBwD0
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2015ac
+- id: 2015-colour-music
+  title: Colour Music
+  pure_type: recorded-work
+  date: 2015-11
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: https://charlesmartin.bandcamp.com/album/colour-music
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2015ab
+- id: 2014-helyard-hunter-martin-experimental-music-studio
+  title: 'Helyard, Hunter, Martin: Experimental Music Studio Performance (ANU School of Music
+    and ANU Drill Hall Gallery)'
+  pure_type: live-performance
+  date: 2014-09
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Erin Helyard
+    role: Performer
+  - name: Alexander Hunter
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: ''
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Helyard2014aa
+- id: 2014-ensemble-metatone-colour-music
+  title: 'Ensemble Metatone: Colour Music'
+  pure_type: live-performance
+  date: '2014-08-24'
+  venue: ANU Drill Hall Gallery (recorded live for the Colour Music album)
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: https://charlesmartin.bandcamp.com/album/colour-music
+  video: https://youtu.be/ICeHWlNRsgU
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - smcclab:2014-08-24:ensemble-metatone-colour-music
+  - publications.bib:Martin2014ab
+- id: 2014-ensemble-metatone-loner-series-concert
+  title: 'Ensemble Metatone: Loner Series Concert'
+  pure_type: live-performance
+  date: 2014-03
+  venue: You Are Here Festival
+  city: Canberra
+  country: Australia
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: https://youtu.be/vNdSjO7H9vE
+  video: https://youtu.be/vNdSjO7H9vE
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2014ac
+- id: 2014-ensemble-metatone
+  title: Ensemble Metatone
+  pure_type: recorded-work
+  date: 2014-03
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: https://charlesmartin.bandcamp.com/album/ensemble-metatone/
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Ensemble-Metatone2014sf
+- id: 2013-ensemble-evolution-showcase-concert
+  title: 'Ensemble Evolution: Showcase Concert'
+  pure_type: live-performance
+  date: 2013-11
+  venue: Percussive Arts Society International Convention
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Maria Finkelmeier
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  - name: Jacob Remington
+    role: Performer
+  url: https://youtu.be/zqnffMAHbPA
+  video: https://youtu.be/zqnffMAHbPA
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Finkelmeier2013aa
+- id: 2013-ensemble-metatone-research-concert-2013-08
+  title: 'Ensemble Metatone: Research Concert 2013-08-03'
+  pure_type: live-performance
+  date: 2013-08
+  venue: ANU Research Publications
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: http://hdl.handle.net/1885/101467
+  video: https://youtu.be/mk06KN2LC3c
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2013ec
+  - publications.bib:Martin2013la
+- id: 2013-ensemble-metatone-research-rehearsal-2013-04
+  title: 'Ensemble Metatone: Research Rehearsal 2013-04-20, Set 1'
+  pure_type: live-performance
+  date: 2013-08
+  venue: ANU Research Publications
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Christina Hopgood
+    role: Performer
+  - name: Jonathan Griffiths
+    role: Performer
+  - name: Yvonne Lam
+    role: Performer
+  url: http://hdl.handle.net/1885/101466
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2013qr
+  - publications.bib:Martin2013cs
+  - publications.bib:Martin2013hb
+  - publications.bib:Martin2013wd
+  - publications.bib:Martin2013oq
+  - publications.bib:Martin2013it
+- id: 2013-nordlig-vinter
+  title: Nordlig Vinter
+  pure_type: recorded-work
+  date: 2013-07
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  url: https://charlesmartin.bandcamp.com/album/nordlig-vinter
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2013ab
+- id: 2013-nordlig-vinter-for-vibraphone-and-ios
+  title: Nordlig Vinter for Vibraphone and iOS Devices
+  pure_type: live-performance
+  date: 2013-05
+  venue: Musical Program of the International Conference on New Interfaces for Musical Expression
+  city: Daejeon
+  country: Republic of Korea
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  url: ''
+  video: https://youtu.be/qjCkrCMpCtU
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Martin2013aa
+- id: 2013-ensemble-evolution-sounds-from-the-treetops
+  title: 'Ensemble Evolution: Sounds from the Treetops'
+  pure_type: recorded-work
+  date: 2013-02
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Charles Martin
+    role: Performer
+  - name: Maria Finkelmeier
+    role: Performer
+  - name: Jacob Remington
+    role: Performer
+  url: https://ensembleevolution.bandcamp.com/album/sounds-from-the-treetops
+  video: ''
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Evolution2013kc
+- id: 2010-the-last-man-to-die
+  title: THE LAST MAN TO DIE
+  pure_type: live-performance
+  date: 2010-07
+  venue: Touring theatrical performance in Canberra, Sydney, and Perth, Australia
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Hanna Cormick
+    role: Performer
+  - name: Benjamin Forster
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: https://charlesmartin.com.au/lmtd/
+  video: https://vimeo.com/14152601
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Cormick2010aa
+- id: 2010-strike-on-stage-1-2-for
+  title: Strike on Stage 1.2 for percussion and interactive media
+  pure_type: live-performance
+  date: 2010-06
+  venue: Musical Program of the Australasian Computer Music Conference
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Chi-Hsia Lai
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  url: https://vimeo.com/13543935
+  video: https://vimeo.com/13543935
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Lai2010ab
+  - publications.bib:Lai2010aa
+- id: 2009-vital-lmtd
+  title: Vital LMTD [cross-artform performance by Last Man to Die]
+  pure_type: live-performance
+  date: 2009-10
+  venue: ''
+  city: ''
+  country: ''
+  my_role: ''
+  contributors:
+  - name: Hanna Cormick
+    role: Performer
+  - name: Charles Martin
+    role: Performer
+  - name: Benjamin Forster
+    role: Performer
+  url: http://www.lastmantodie.net/search/label/vitallmtd
+  video: https://vimeo.com/8706825
+  doi: ''
+  evidence: []
+  research_statement:
+    background: ''
+    contribution: ''
+    significance: ''
+  pure:
+    status: todo
+    id: ''
+  sources:
+  - publications.bib:Cormick2009aa

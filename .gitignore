@@ -7,3 +7,6 @@ _bibliography/publications.bib-e
 
 # Mastodon API token for toot-post.rb
 .mastodon-token
+
+# Generated Pure upload files (scripts/pure_export.py)
+_pure/out/

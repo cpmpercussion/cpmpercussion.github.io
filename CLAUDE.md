@@ -110,3 +110,13 @@ carousel:
 - Skip-to-content link is in `_includes/nav.html`; `<main>` has `id="main-content"` in `_layouts/default.html`
 - "Read more" links on the homepage use `visually-hidden` spans with post titles for screen readers
 - Twitter card type is `summary_large_image` (set in `_config.yml`)
+
+### Research Portal Plus (Pure) workflow
+
+`make pure` (or `uv run scripts/pure_export.py all --in-pure <file>`) prepares records for ANU's Pure. The portal blocks scripted access and staff can't write through the API, so the output is for manual upload:
+
+- `_pure/out/missing-traditional.bib`: cleaned BibTeX of papers to import (Pure: Add new → Research output → Import from file).
+- `_pure/ntros.yml`: **hand-curated, committed** register of NTROs (performances, recordings, installations), seeded from `publications.bib` and `../smcclab.github.io/_data/performances.yml`. Sync only adds new records and fills empty fields; it never overwrites curated values. Track progress with `pure.status` (todo/submitted/in-pure/skip).
+- `_pure/out/ntro-sheets.md`: one copy-paste sheet per NTRO still to enter, flagging missing fields and counting the 2000-character research statement.
+
+`--in-pure` accepts a Pure BibTeX/RIS export, a portal page saved from the browser, or a list of titles/DOIs, and excludes matches by DOI or fuzzy title. `_pure/out/` is gitignored.
