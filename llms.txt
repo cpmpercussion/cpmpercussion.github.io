@@ -5,7 +5,7 @@
 
 ## About
 
-{{ site.data.framing.one_line | strip }} He is a Senior Lecturer in Computer Science at the Australian National University (ANU) in Canberra, Australia, where he directs the Sound, Music and Creative Computing Lab (SMCCLAB).
+{{ site.data.framing.one_line | strip }} He is an Associate Professor in Computer Science at the Australian National University (ANU) in Canberra, Australia, where he directs the Sound, Music and Creative Computing Lab (SMCCLAB).
 
 ## Why this work matters
 
