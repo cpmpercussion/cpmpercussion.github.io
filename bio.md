@@ -31,7 +31,7 @@ Charles Martin is an Australian computer scientist, percussionist and digital ar
 
 Charles develops musical apps such as MicroJam and PhaseRings, researches creative AI, and performs music with Ensemble Metatone and Andromeda is Coming. At the ANU, Charles teaches creative computing and leads research into intelligent musical instruments. His lab's focus is on developing new intelligent instruments, performing new music with them, and bringing them to a broad audience of musicians and performers.
 
-Prior to his present appointment as an Associate Professor in computer science at the ANU, Charles was a postdoctoral research fellow on the [EPEC project (Engineering Predictability with Embodied Cognition)](https://www.uio.no/ritmo/english/projects/all/epec/) in the University of Oslo's [Robotics and Intelligent Systems](https://www.mn.uio.no/ifi/english/research/groups/robin/) research group (2016-2019). He now leads the Australian node of Norway's [MishMash Centre for AI and Creativity](https://mishmash.no).
+Prior to his present appointment as an Associate Professor in computer science at the ANU, Charles was a postdoctoral research fellow on the [EPEC project (Engineering Predictability with Embodied Cognition)](https://www.uio.no/ritmo/english/projects/all/epec/) in the University of Oslo's [Robotics and Intelligent Systems](https://www.mn.uio.no/ifi/english/research/groups/robin/) research group (2016-2019). He now leads a node of Norway's [MishMash Centre for AI and Creativity](https://mishmash.no) at ANU.
 
 {% include framing-long.html %}
 
