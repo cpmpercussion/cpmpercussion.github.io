@@ -12,7 +12,7 @@ This page collects indicators of research esteem, leadership and service in one 
 
 ## Roles
 
-- Senior Lecturer, School of Computing, Australian National University (2022--). Lecturer (2019--2021).
+- Associate Professor, School of Computing, Australian National University (2027--). Senior Lecturer (2022--2026). Lecturer (2019--2021).
 - Interim Associate Director (Education), ANU School of Computing (April 2026--).
 - Lead of the ANU node of the [MishMash Centre for AI and Creativity](https://mishmash.no), Norway (2026--).
 - Visiting Scientist, CSIRO (2021--).
