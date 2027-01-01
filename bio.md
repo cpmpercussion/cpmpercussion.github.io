@@ -2,7 +2,7 @@
 layout: page
 title: Biography
 permalink: /bio/
-description: "Charles Martin builds intelligent musical instruments and open-source AI tools that let musicians, students and researchers work with AI in live, creative settings, and leads the Australian node of Norway's MishMash Centre for AI and Creativity."
+description: "Charles Martin builds intelligent musical instruments and open-source AI tools that let musicians, students and researchers work with AI in live, creative settings, and leads a node of Norway's MishMash Centre for AI and Creativity at ANU."
 image: /assets/bio/charlesmartin-synth-profile.jpg
 carousel:
   - image: /assets/bio/charlesmartin-synth-profile.jpg
